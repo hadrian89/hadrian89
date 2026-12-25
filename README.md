@@ -22,7 +22,7 @@ I'm a Lead AI Engineer at IBM UK with ~14.5 years of enterprise software deliver
 - Led architecture, build and deployment of IBM's first production-grade Retail Banking AI Agent on NatWest's Cora platform (12.9M conversations/year), leading a team of 10 engineers
 - Designed and deployed AI systems for UK Tier-1 banking on AWS Bedrock AgentCore and Amazon EKS
 - Team leadership: mentoring, task allocation, merge-request reviews and deployment governance, with strong deployment feedback over the past year+
-- Presented at Xstock Edinburgh · YouTube channel **AgentsInTheWild**
+- Presented at Xstock Edinburgh
 
 ---
 
